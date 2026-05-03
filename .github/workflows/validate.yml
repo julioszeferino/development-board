@@ -31,6 +31,9 @@ jobs:
       - name: Test
         run: npm test -- --passWithNoTests
 
+      - name: Validate submission policy
+        run: npm run validate:submission
+
       - name: Validate release assets
         run: |
           test -f main.js
