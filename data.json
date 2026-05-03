@@ -1,0 +1,9 @@
+{
+  "sandboxFolder": "tasks",
+  "archiveFolder": "tasks/archive",
+  "defaultContext": "Life",
+  "defaultType": "Task",
+  "defaultPriority": "Medium",
+  "showStoryPoints": true,
+  "showEnergyLevel": true
+}

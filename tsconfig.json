@@ -1,0 +1,31 @@
+{
+  "compilerOptions": {
+    "baseUrl": ".",
+    "ignoreDeprecations": "5.0",
+    "rootDir": "src/obsidian-board-design",
+    "inlineSourceMap": true,
+    "inlineSources": true,
+    "module": "ESNext",
+    "target": "ES2018",
+    "allowImportingTsExtensions": false,
+    "moduleResolution": "bundler",
+    "importHelpers": true,
+    "isolatedModules": true,
+    "strictNullChecks": true,
+    "strict": true,
+    "allowSyntheticDefaultImports": true,
+    "experimentalDecorators": true,
+    "preserveValueImports": false,
+    "lib": ["ES2018", "DOM"],
+    "jsx": "react",
+    "jsxFactory": "React.createElement",
+    "jsxFragmentFactory": "React.Fragment",
+    "outDir": ".",
+    "paths": {
+      "obsidian": ["node_modules/obsidian/obsidian.d.ts"],
+      "src/*": ["src/obsidian-board-design/*"]
+    }
+  },
+  "include": ["src/obsidian-board-design/**/*.ts", "src/obsidian-board-design/**/*.tsx"],
+  "exclude": ["node_modules"]
+}

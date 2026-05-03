@@ -1,0 +1,10 @@
+{
+  "id": "development-board",
+  "name": "Development Board",
+  "version": "0.1.0",
+  "minAppVersion": "1.4.0",
+  "description": "Plan and track development tasks on a Markdown-backed Kanban board inside Obsidian.",
+  "author": "julioszeferino",
+  "authorUrl": "mailto:julioszeferino@gmail.com",
+  "isDesktopOnly": false
+}
